@@ -1,0 +1,20 @@
+{
+  "name": "dblite/db-lite-admin",
+  "description": "Lightweight database admin functionality for Laravel",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "DbLite\\Admin\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "DbLite\\Admin\\DbLiteAdminServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
